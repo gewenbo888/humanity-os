@@ -36,6 +36,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Humanity OS · 人类操作系统" }],
     title: "Humanity OS — Operating System for Cognition, Decisions & Civilization",
     description:
       "Unified computational substrate. Seven subsystems share one world model. Simulate civilization. Train cognition. Audit ethics.",
@@ -46,6 +47,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Humanity OS",
     description: "An operating system for human cognition, decisions, and civilization.",
