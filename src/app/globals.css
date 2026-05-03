@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background: #070809;
+  color: #e7e9ec;
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+
+::selection { background: #7cf6c8; color: #070809; }
+
+@layer components {
+  .panel {
+    @apply bg-panel border border-edge rounded-md;
+  }
+  .panel-h {
+    @apply px-3 py-2 border-b border-edge text-[11px] uppercase tracking-[0.18em] text-sub flex items-center justify-between;
+  }
+  .pill {
+    @apply inline-flex items-center gap-1.5 px-2 py-0.5 text-[10px] uppercase tracking-[0.16em] border border-edge rounded-sm text-sub;
+  }
+  .num {
+    @apply font-mono tabular-nums;
+  }
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  .scan {
+    background: repeating-linear-gradient(
+      180deg,
+      rgba(124,246,200,0.04) 0px,
+      rgba(124,246,200,0.04) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  }
+  .btn {
+    @apply inline-flex items-center gap-2 px-3 py-1.5 border border-edge text-xs uppercase tracking-[0.18em] text-ink hover:bg-edge hover:border-accent transition-colors rounded-sm;
+  }
+  .btn-primary {
+    @apply border-accent text-accent hover:bg-accent hover:text-bg;
+  }
+  .link-row {
+    @apply flex items-center justify-between text-xs px-3 py-2 border-b border-edge hover:bg-edge/40 transition-colors;
+  }
+}
+
+/* faint sweep animation for active modules */
+@keyframes pulse-edge {
+  0%, 100% { box-shadow: 0 0 0 1px rgba(124,246,200,0.2), 0 0 24px -6px rgba(124,246,200,0.0); }
+  50%      { box-shadow: 0 0 0 1px rgba(124,246,200,0.6), 0 0 28px -6px rgba(124,246,200,0.5); }
+}
+.live { animation: pulse-edge 2.4s ease-in-out infinite; }
+
+@keyframes ticker {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+.ticker-track { animation: ticker 60s linear infinite; }
+
+/* graph svg */
+.node-circle { fill: #0d0f12; stroke: #7cf6c8; stroke-width: 1.2; }
+.node-circle.active { fill: #7cf6c8; stroke: #7cf6c8; }
+.edge-line { stroke: #2a2f37; stroke-width: 1; }
+.edge-line.active { stroke: #7cf6c8; stroke-width: 1.4; opacity: 0.85; }
