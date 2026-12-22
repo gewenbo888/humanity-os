@@ -177,6 +177,73 @@ export default function OverviewPage() {
           </div>
         </div>
       </section>
+
+      {/* Sovereign Infrastructure */}
+      <section className="panel">
+        <div className="panel-h">
+          <span>{lang === "zh" ? "现实主权基础设施 · 创造者实战套件" : "Sovereign Infrastructure · Builder Edition"}</span>
+          <span className="pill text-accent border-accent">0% CUT</span>
+        </div>
+        <div className="p-5 md:p-6 space-y-4">
+          <p className="text-sm text-sub max-w-3xl leading-relaxed">
+            {lang === "zh"
+              ? "每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,663（¥11,900+）和大量试错时间。耗时 29 天实测 79 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 77 套自托管源码包整合成 $59 合辑，所以你能一次性自建并实现 0% 平台抽成。"
+              : "Renting fragmented SaaS & AI APIs drains $1,663+ and 20 hours every week. After 29 days auditing 79 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 77 self-hosted Node/CLI kits into one $59 bundle—so your margin stays yours with 0% platform cut."}
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <a
+              href="https://psyverse.fun/pay?src=humanity-os"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group panel p-5 hover:border-accent transition-colors block"
+            >
+              <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent">
+                {lang === "zh" ? "数字 OS · ¥99 / ¥199 · $29 / $49" : "DIGITAL OS · $29 / $49 · ¥99 / ¥199"}
+              </div>
+              <div className="mt-2 font-mono text-lg text-ink group-hover:text-accent transition-colors">
+                {lang === "zh" ? "《现实主权》五卷本完整版" : "Reality Sovereignty (180k Words)"}
+              </div>
+              <p className="mt-2 text-xs text-sub leading-relaxed">
+                {lang === "zh"
+                  ? "94 页精排矢量 PDF + 离线 Web-Book + Obsidian 双链库，涵盖一人工业联合体与独立收款架构。"
+                  : "94-page vector PDF + offline Web-Book + Obsidian vault on autonomous systems and direct settlement."}
+              </p>
+              <div className="mt-3 font-mono text-[11px] text-accent">
+                {lang === "zh" ? "前往数字自贩机解锁 →" : "Unlock via psyverse.fun/pay →"}
+              </div>
+            </a>
+            <a
+              href="https://sovereign-ai.psyverse.fun/?src=humanity-os"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group panel p-5 hover:border-accent2 transition-colors block"
+            >
+              <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent2">
+                {lang === "zh" ? "生产套件 · $59 打包（原价 $1,663）" : "PRODUCTION BUNDLE · $59 VS $1,663"}
+              </div>
+              <div className="mt-2 font-mono text-lg text-ink group-hover:text-accent2 transition-colors">
+                {lang === "zh" ? "Sovereign AI Hub（79 工具 · 77 源码包）" : "Sovereign AI Hub (79 Tools · 77 Kits)"}
+              </div>
+              <p className="mt-2 text-xs text-sub leading-relaxed">
+                {lang === "zh"
+                  ? "79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。"
+                  : "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification."}
+              </p>
+              <div className="mt-3 font-mono text-[11px] text-accent2">
+                {lang === "zh" ? "进入 Sovereign AI Hub →" : "Open Sovereign AI Hub →"}
+              </div>
+            </a>
+          </div>
+          <div className="flex flex-wrap gap-6 pt-1 font-mono text-[11px] text-sub">
+            <a href="https://ai-for-money.psyverse.fun/?src=humanity-os" target="_blank" rel="noopener noreferrer" className="hover:text-accent">
+              {lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}
+            </a>
+            <a href="https://psyverse.fun/payment?src=humanity-os" target="_blank" rel="noopener noreferrer" className="hover:text-accent">
+              {lang === "zh" ? "微信 · 支付宝 · Base USDC · PayPal ↗" : "WeChat · Alipay · Base USDC · PayPal ↗"}
+            </a>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
