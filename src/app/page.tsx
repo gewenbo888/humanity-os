@@ -187,12 +187,12 @@ export default function OverviewPage() {
         <div className="p-5 md:p-6 space-y-4">
           <p className="text-sm text-sub max-w-3xl leading-relaxed">
             {lang === "zh"
-              ? "每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,663（¥11,900+）和大量试错时间。耗时 29 天实测 79 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 77 套自托管源码包整合成 $59 合辑，所以你能一次性自建并实现 0% 平台抽成。"
-              : "Renting fragmented SaaS & AI APIs drains $1,663+ and 20 hours every week. After 29 days auditing 79 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 77 self-hosted Node/CLI kits into one $59 bundle—so your margin stays yours with 0% platform cut."}
+              ? "每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,777（¥12,700+）和大量试错时间。耗时 29 天实测 85 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 83 套自托管源码包整合成 $59 合辑（立省 $1,718），所以你能一次性自建并实现 0% 平台抽成。"
+              : "Renting fragmented SaaS & AI APIs drains $1,777+ and 20 hours every week. After 29 days auditing 85 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 83 self-hosted Node/CLI kits into one $59 bundle (save $1,718)—so your margin stays yours with 0% platform cut."}
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <a
-              href="https://psyverse.fun/pay?src=humanity-os"
+              href="https://psyverse.fun/pay?sku=master&src=humanity-os"
               target="_blank"
               rel="noopener noreferrer"
               className="group panel p-5 hover:border-accent transition-colors block"
@@ -213,28 +213,31 @@ export default function OverviewPage() {
               </div>
             </a>
             <a
-              href="https://sovereign-ai.psyverse.fun/?src=humanity-os"
+              href="https://psyverse.fun/pay?sku=sovereign-ai&src=humanity-os#arsenal"
               target="_blank"
               rel="noopener noreferrer"
               className="group panel p-5 hover:border-accent2 transition-colors block"
             >
               <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent2">
-                {lang === "zh" ? "生产套件 · $59 打包（原价 $1,663）" : "PRODUCTION BUNDLE · $59 VS $1,663"}
+                {lang === "zh" ? "生产套件 · $59 打包（原价 $1,777）" : "PRODUCTION BUNDLE · $59 VS $1,777"}
               </div>
               <div className="mt-2 font-mono text-lg text-ink group-hover:text-accent2 transition-colors">
-                {lang === "zh" ? "Sovereign AI Hub（79 工具 · 77 源码包）" : "Sovereign AI Hub (79 Tools · 77 Kits)"}
+                {lang === "zh" ? "Sovereign AI Hub（85 工具 · 83 源码包）" : "Sovereign AI Hub (85 Tools · 83 Kits)"}
               </div>
               <p className="mt-2 text-xs text-sub leading-relaxed">
                 {lang === "zh"
-                  ? "79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。"
-                  : "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification."}
+                  ? "85 款在线 Base USDC x402 API 与 MCP 端点 + 83 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。"
+                  : "85 live Base USDC x402 APIs & MCP endpoints plus 83 self-hosted Node/CLI kits with 5-chain USDC/USDT verification."}
               </p>
               <div className="mt-3 font-mono text-[11px] text-accent2">
-                {lang === "zh" ? "进入 Sovereign AI Hub →" : "Open Sovereign AI Hub →"}
+                {lang === "zh" ? "立即解锁 $59 源码合辑 →" : "Unlock $59 Builder Bundle →"}
               </div>
             </a>
           </div>
           <div className="flex flex-wrap gap-6 pt-1 font-mono text-[11px] text-sub">
+            <a href="https://sovereign-ai.psyverse.fun/?src=humanity-os" target="_blank" rel="noopener noreferrer" className="hover:text-accent">
+              {lang === "zh" ? "Sovereign AI 85 工具总站 ↗" : "Sovereign AI 85 Tools Hub ↗"}
+            </a>
             <a href="https://ai-for-money.psyverse.fun/?src=humanity-os" target="_blank" rel="noopener noreferrer" className="hover:text-accent">
               {lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}
             </a>
