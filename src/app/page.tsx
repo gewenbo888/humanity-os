@@ -187,8 +187,8 @@ export default function OverviewPage() {
         <div className="p-5 md:p-6 space-y-4">
           <p className="text-sm text-sub max-w-3xl leading-relaxed">
             {lang === "zh"
-              ? "每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $2,176（¥15,500+）和大量试错时间。耗时 29 天实测 106 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 104 套自托管源码包整合成 $59 合辑（立省 $2,117），所以你能一次性自建并实现 0% 平台抽成。"
-              : "Renting fragmented SaaS & AI APIs drains $2,176+ and 20 hours every week. After 29 days auditing 106 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 104 self-hosted Node/CLI kits into one $59 bundle (save $2,117)—so your margin stays yours with 0% platform cut."}
+              ? "每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $2,214（¥15,800+）和大量试错时间。耗时 30 天实测 108 款在线工具后，我们不仅提供 $9 核心 5 件套体验版（立省 $86），更把 18 万字《现实主权》数字 OS（¥99/¥199）与 106 套自托管源码包整合成 $59 合辑（立省 $2,155），所以你能一次性自建并实现 0% 平台抽成。"
+              : "Renting fragmented SaaS & AI APIs drains $2,214+ and 20 hours every week. After 30 days auditing 108 live tools, however, start with our $9 Top-5 Starter Pack or package the exact 180k-word Reality Sovereignty OS ($29/$49) and 106 self-hosted Node/CLI kits into one $59 bundle (save $2,155)—so your margin stays yours with 0% platform cut."}
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <a
@@ -219,15 +219,15 @@ export default function OverviewPage() {
               className="group panel p-5 hover:border-accent2 transition-colors block"
             >
               <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent2">
-                {lang === "zh" ? "生产套件 · $59 打包（原价 $2,176）" : "PRODUCTION BUNDLE · $59 VS $2,176"}
+                {lang === "zh" ? "生产套件 · $9 体验 / $59 打包（原价 $2,214）" : "PRODUCTION BUNDLE · $9 STARTER · $59 VS $2,214"}
               </div>
               <div className="mt-2 font-mono text-lg text-ink group-hover:text-accent2 transition-colors">
-                {lang === "zh" ? "Sovereign AI Hub（106 工具 · 104 源码包）" : "Sovereign AI Hub (106 Tools · 104 Kits)"}
+                {lang === "zh" ? "Sovereign AI Hub（108 工具 · 106 源码包）" : "Sovereign AI Hub (108 Tools · 106 Kits)"}
               </div>
               <p className="mt-2 text-xs text-sub leading-relaxed">
                 {lang === "zh"
-                  ? "106 款在线 Base USDC x402 API 与 MCP 端点 + 104 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。"
-                  : "106 live Base USDC x402 APIs & MCP endpoints plus 104 self-hosted Node/CLI kits with 5-chain USDC/USDT verification."}
+                  ? "108 款在线 Base USDC x402 API 与 MCP 端点 + 106 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。"
+                  : "108 live Base USDC x402 APIs & MCP endpoints plus 106 self-hosted Node/CLI kits with 5-chain USDC/USDT verification."}
               </p>
               <div className="mt-3 font-mono text-[11px] text-accent2">
                 {lang === "zh" ? "立即解锁 $59 源码合辑 →" : "Unlock $59 Builder Bundle →"}
@@ -235,8 +235,11 @@ export default function OverviewPage() {
             </a>
           </div>
           <div className="flex flex-wrap gap-6 pt-1 font-mono text-[11px] text-sub">
+            <a href="https://psyverse.fun/pay?sku=sovereign-ai&tier=starter&src=humanity-os#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-accent2">
+              {lang === "zh" ? "$9 核心 5 件套体验版 →" : "$9 Top-5 Starter Pack →"}
+            </a>
             <a href="https://sovereign-ai.psyverse.fun/?src=humanity-os" target="_blank" rel="noopener noreferrer" className="hover:text-accent">
-              {lang === "zh" ? "Sovereign AI 106 工具总站 ↗" : "Sovereign AI 106 Tools Hub ↗"}
+              {lang === "zh" ? "Sovereign AI 108 工具总站 ↗" : "Sovereign AI 108 Tools Hub ↗"}
             </a>
             <a href="https://ai-for-money.psyverse.fun/?src=humanity-os" target="_blank" rel="noopener noreferrer" className="hover:text-accent">
               {lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}
